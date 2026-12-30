@@ -169,7 +169,7 @@ namespace RD_AAOW
 			{
 			// Подготовка
 			RDMessageButtons res = RDInterface.MessageBox (RDMessageFlags.Question |
-				RDMessageFlags.CenterText | RDMessageFlags.LockSmallSize,
+				RDMessageFlags.CenterText /*| RDMessageFlags.LockSmallSize*/,
 				"Требуется загрузить один файл выгрузки или директорию с несколькими файлами?",
 				"Один файл", "Директория", RDLocale.GetDefaultText (RDLDefaultTexts.Button_Cancel));
 
@@ -259,7 +259,7 @@ namespace RD_AAOW
 				}
 			else
 				{
-				RDInterface.MessageBox (RDMessageFlags.Warning | RDMessageFlags.CenterText | RDMessageFlags.LockSmallSize,
+				RDInterface.MessageBox (RDMessageFlags.Warning | RDMessageFlags.CenterText /*| RDMessageFlags.LockSmallSize*/,
 					string.Format (RDLocale.GetDefaultText (RDLDefaultTexts.Message_SaveFailure_Fmt),
 					Path.GetFileName (SFDialog.FileName)));
 				}
@@ -281,7 +281,7 @@ namespace RD_AAOW
 				RDInterface.MessageBox (RDMessageFlags.Success | RDMessageFlags.CenterText,
 					"Файл успешно загружен", 750);
 			else
-				RDInterface.MessageBox (RDMessageFlags.Warning | RDMessageFlags.CenterText | RDMessageFlags.LockSmallSize,
+				RDInterface.MessageBox (RDMessageFlags.Warning | RDMessageFlags.CenterText /*| RDMessageFlags.LockSmallSize*/,
 					string.Format (RDLocale.GetDefaultText (RDLDefaultTexts.Message_LoadFailure_Fmt),
 					Path.GetFileName (KODialog.FileName)));
 
@@ -299,7 +299,7 @@ namespace RD_AAOW
 				RDInterface.MessageBox (RDMessageFlags.Success | RDMessageFlags.CenterText,
 					"Файл успешно сохранён", 750);
 			else
-				RDInterface.MessageBox (RDMessageFlags.Warning | RDMessageFlags.CenterText | RDMessageFlags.LockSmallSize,
+				RDInterface.MessageBox (RDMessageFlags.Warning | RDMessageFlags.CenterText /*| RDMessageFlags.LockSmallSize*/,
 					string.Format (RDLocale.GetDefaultText (RDLDefaultTexts.Message_SaveFailure_Fmt),
 					Path.GetFileName (KSDialog.FileName)));
 			}
